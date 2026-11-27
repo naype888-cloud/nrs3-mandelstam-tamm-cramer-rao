@@ -2,7 +2,8 @@
 
 <div align="center">
 
-# RS<sup>N</sup>³ · Mandelstam–Tamm et Cramér–Rao
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oscuro/titre_mtcr.png"><img src="assets/claro/titre_mtcr.png" alt="RS^N³ · Mandelstam–Tamm et Cramér–Rao" width="860"></picture>
+**"RS<sup>N</sup>³ · Mandelstam–Tamm et Cramér–Rao"**
 ### Deux visages de l'incertitude quantique : vitesse d'évolution et borne d'estimation de phase
 
 **Eduardo Nava Hernández**  
