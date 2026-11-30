@@ -124,14 +124,24 @@ Sur la paire transport-position (T_d, P_d), l'efficacité F_P / F_Q vaut exactem
 
 ## 🔬 Tableau des contributions Physlib fusionnées
 
+<details>
+<summary><b>🔬 Tableau des contributions Physlib fusionnées (2 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
+
 | PR Physlib | Fichier amont (`PhyslibAlpha/…`) | Énoncé formel principal | Objet physique | Statut |
 |:---:|:---|:---|:---:|:---:|
 | **#1711** | `TightBindingChain/MandelstamTamm` | Borne de vitesse \|⟨J⟩\| ≤ 2 ΔH ΔX et borne ⟨J⟩²/Var X ≤ 4 Var H | Mandelstam–Tamm & Cramér–Rao | **MERGED** |
 | **#1739** | `TightBindingChain/MandelstamTammMaxCurrent` | Réflection exacte du ratio d'efficacité 1/C_N² sur l'état maximal | Saturation d ≤ 3 et limite Szegő | **MERGED** |
 
+</details>
+
 ---
 
 ## 📚 Catalogue des modules Lean
+
+<details>
+<summary><b>📚 Catalogue des modules Lean (7 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
 
 | Module | Théorème principal | Signification formelle | `sorry` |
 |:---|:---|:---|:---:|
@@ -143,9 +153,15 @@ Sur la paire transport-position (T_d, P_d), l'efficacité F_P / F_Q vaut exactem
 | [`CramerRao.lean`](NRS3MandelstamTammCramerRao/CramerRao.lean) | `fisher_le_qfi` | Borne quantique de Cramér–Rao F_X ≤ F_Q = 4 Var(H) | 0 |
 | [`Verification/Axioms.lean`](Verification/Axioms.lean) | `#print axioms` | Les sept théorèmes ci-dessus dépendent des seuls axiomes standards de Lean [propext, Classical.choice, Quot.sound] | 0 |
 
+</details>
+
 ---
 
 ## 🏛️ La mosaïque
+
+<details>
+<summary><b>🏛️ La mosaïque (16 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
 
 | Dépôt | Objet |
 |:---|:---|
@@ -165,11 +181,17 @@ Sur la paire transport-position (T_d, P_d), l'efficacité F_P / F_Q vaut exactem
 | [`13 · nrs3-rovelli-lqg`](https://github.com/naype888-cloud/nrs3-rovelli-lqg) | Gravité quantique à boucles : spectre d'aire discrète, opérateur de surface et saturation de spin |
 | [`14 · nrs3-uncertainty-cone`](https://github.com/naype888-cloud/nrs3-uncertainty-cone) | Cône de lumière futur et cercle de Minkowski : structure causale sous revêtement SL(2, ℂ) |
 | [`15 · lean4-commits`](https://github.com/naype888-cloud/lean4-commits) | 53 PRs fusionnées dans leanprover-community/physlib : catalogue de preuves formelles, `0 sorry`, ZFC |
+
+</details>
 ---
 
 ## ⏱️ Chronologie historique (1911–1945)
 
 La formalisation résout avec les outils de la théorie des opérateurs une problématique issue de l'ère Solvay :
+
+<details>
+<summary><b>⏱️ Chronologie historique (1911–1945) (10 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
 
 | Année | Événement historique | Dépôt associé |
 |:---:|:---|:---:|
@@ -183,6 +205,8 @@ La formalisation résout avec les outils de la théorie des opérateurs une prob
 | **1929–30** | Robertson et Schrödinger : inégalité avec terme de covariance | [Dépôt de base (`D2`)](https://github.com/naype888-cloud/nava-robertson-schrodinger) |
 | **1934** | Robertson : déterminant d'indétermination multi-observables | [Dépôt de base (`D49`)](https://github.com/naype888-cloud/nava-robertson-schrodinger) |
 | **1945–46** | Mandelstam et Tamm : borne temps-énergie quantique ; Rao (1945), Cramér (1946) | **[`nrs3-mandelstam-tamm-cramer-rao`](https://github.com/naype888-cloud/nrs3-mandelstam-tamm-cramer-rao)** (ce dépôt) |
+
+</details>
 
 ---
 
